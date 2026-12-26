@@ -1,0 +1,10 @@
+camera:
+  device_id: 0
+  process_every_n_frames: 3
+
+recognition:
+  confidence_threshold: 0.40
+  fallback_cosine_pkl: "embeddings/embeddings.pkl"
+
+attendance:
+  grace_period_sec: 300
